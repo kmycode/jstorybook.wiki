@@ -1,5 +1,5 @@
 * [トップページ](Home)
-* jStorybookとは
+* [jStorybookとは](About)
 + [インストール](Install)
 * [更新履歴](Whatsnew)
 * [説明書](Document)
