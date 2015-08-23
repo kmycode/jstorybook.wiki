@@ -2,3 +2,4 @@
 
 ##チップ
 * [エンティティに項目を追加](AddEditEntityColumn)
+* [エンティティの編集項目の種類を追加](AddEntityPropertyType)
