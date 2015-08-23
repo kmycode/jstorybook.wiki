@@ -1,7 +1,7 @@
 #説明書
 
 ##序章
-* jStorybookとは
+* [jStorybookとは](About)
 * [インストール](Install)
 * 用語説明
 
