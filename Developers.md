@@ -1,10 +1,16 @@
 #開発者向け
 
-##チップ
+##仕様（Ver.6.x以降）
+* [MVVM](MVVMSpec)
+* [メッセンジャ](MessengerSpec)
+* [アクション](ActionSpec)
+* [設定項目](SettingSpec)
+
+##決まり
+* [バージョン番号の決め方](VersionRule)
+
+##チップ（Ver.5.x以前）
 * [エンティティに項目を追加](AddEditEntityColumn)
 * [エンティティの編集項目の種類を追加](AddEntityPropertyType)
 * [設定項目の追加](AddSettingParameter)
 * [バージョン番号を変更](ChangeVersionNumber)
-
-##決まり
-* [バージョン番号の決め方](VersionRule)
