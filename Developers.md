@@ -5,6 +5,7 @@
 * [メッセンジャ](MessengerSpec)
 * [アクション](ActionSpec)
 * [設定項目](SettingSpec)
+* [文字列リテラル](StringLiteralSpec)
 
 ##決まり
 * [バージョン番号の決め方](VersionRule)
