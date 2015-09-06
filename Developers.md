@@ -4,6 +4,8 @@
 * [MVVM](MVVMSpec)
 * [メッセンジャ](MessengerSpec)
 * [アクション](ActionSpec)
+* コンバータ
+* コンプリータ
 * [設定項目](SettingSpec)
 * [文字列リテラル](StringLiteralSpec)
 
