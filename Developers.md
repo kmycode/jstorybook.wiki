@@ -1,12 +1,16 @@
 #開発者向け
 
-##仕様（Ver.6.x以降）
+##内部仕様（Ver.6.x以降）
+
+###デザインモデル
 * [MVVM](MVVMSpec)
 * [メッセンジャ](MessengerSpec)
 * [アクション](ActionSpec)
 * [コンバータ](ConverterSpec)
 * [コンプリータ](CompleterSpec)
 * [抽象的なビュー](AbstractViewSpec)
+
+###データ
 * [設定項目](SettingSpec)
 * [文字列リテラル](StringLiteralSpec)
 
