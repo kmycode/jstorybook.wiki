@@ -2,6 +2,8 @@
 
 ##内部仕様（Ver.6.x以降）
 
+* [パッケージマップ](PackageMap)
+
 ###デザインモデル
 * [MVVM](MVVMSpec)
 * [メッセンジャ](MessengerSpec)
