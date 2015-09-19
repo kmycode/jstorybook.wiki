@@ -5,9 +5,12 @@
 ###デザインモデル
 * [MVVM](MVVMSpec)
 * [メッセンジャ](MessengerSpec)
-* [コマンド](ActionSpec)
+* [コマンド](CommandSpec)
 * [コンバータ](ConverterSpec)
 * [コンプリータ](CompleterSpec)
+* [汎用モデル](GenericModelSpec)
+* [マネージャ](ManagerSpec)
+* [ユーティリティクラス](UtilSpec)
 
 ###データ
 * [設定項目](SettingSpec)
