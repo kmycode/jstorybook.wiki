@@ -22,7 +22,7 @@ MVVMでは、Vはもちろんビジネスロジックを含みません。
 
 コンバータクラスの具体的な実装方法は、普通に書くよりも、クラス全体を貼り付けたほうが早いでしょう。
 
-`
+```java
 public class BooleanReverseConverter {
 	private final BooleanProperty value = new SimpleBooleanProperty(false);
 	private final BooleanProperty result = new SimpleBooleanProperty(true);
@@ -41,11 +41,6 @@ public class BooleanReverseConverter {
 		return this.result;
 	}
 }
-`
+```
 
 コンストラクタの中で、リスナーとしてビジネスロジックを登録していることに着目して下さい。
-
-### BooleanReverseConverterの使い道（参考）
-
-こんな単純明快なコンバータをなぜわざわざ作ったのか、本稿の説明のためだけに作ったのかと思われる方もいるかもしれませんが、このコンバータにはれっきとした使い道があります。本稿の説明事項ではありませんが、参考のために書きます。
-JavaFXのControlは、disablePropertyを持ちます。これは、trueならばそのコントロールを無効にする（使えなくする）というプロパティです。これに対して、あるモデルのメソッドは、他のメソッドを呼び出すことができるかという論理値を返します。他のメソッドが実行可能ならtrueを返しますが、その結果をそのままdisablePropertyへバインドすることは出来ません。このプロパティを実装したボタンは、メソッドが実行できる時に無効となり、実行できない時に有効となるためです。そこでこのコンバータを利用します。
