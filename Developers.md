@@ -18,6 +18,9 @@
 * [設定項目](SettingSpec)
 * [文字列リテラル](StringLiteralSpec)
 
+###現在分かっている問題点
+* [GETバグ](GetBug)
+
 ##決まり
 * [バージョン番号の決め方](VersionRule)
 
