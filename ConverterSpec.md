@@ -44,3 +44,12 @@ public class BooleanReverseConverter {
 ```
 
 コンストラクタの中で、リスナーとしてビジネスロジックを登録していることに着目して下さい。
+
+このコンバータは、以下のようにして使われます。
+
+```java
+		BooleanReverseConverter converter = new BooleanReverseConverter();
+		converter.valueProperty().bind(vmlist.canExecuteCommandProperty(commandName));
+		button.disableProperty().bind(converter.resultProperty());
+```
+
