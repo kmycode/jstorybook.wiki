@@ -5,13 +5,13 @@
 
 ##Ver.6
 
-|日時|javaファイル数|行数|ステップ数|class|abstract class|interface|enum|ver|
+|日時|java-file|line|step|class|abstract class|interface|enum|ver|
 |---|---|---|---|---|---|---|---|---|
 |15/09/13 17:00|61|3970|2556|61|11|1|5|1|
 
 ##Ver.5
 
-|日時|javaファイル数|行数|ステップ数|class|abstract class|interface|enum|ver|
+|日時|java-file|line|step|class|abstract class|interface|enum|ver|
 |---|---|---|---|---|---|---|---|---|
 |15/09/19 11:00|464|70187|50402|487|24|24|63|2|
 |15/09/13 17:00|464|70187|51445|487|24|24|63|1|
