@@ -74,5 +74,5 @@
 * renewRelationTabメソッド内に、条件分岐１組を追加
 
 ### model.story.EntityEditorModelクラス
-* relationListRenewメソッドに、条件分岐を１組追加
+* 【保留】relationListRenewメソッドに、条件分岐を１組追加（※なんかおかしい）
 * 完了
