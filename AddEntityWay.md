@@ -30,3 +30,9 @@
 ### viewmodel.StoryViewModelクラス
 * ColumnList、List、Selectedプロパティを追加
 * New,Edit,Delete（,Up,Down）コマンドを追加
+
+### ビュー
+* add___EditorTabメソッドを追加
+* add___ListPaneメソッドを追加
+* applyMessengerメソッドに処理を追加
+* お疲れ様でした。これで完了です。あとはタブを表示するメニューを作るなりアイコンを作るなり（ｒｙ
