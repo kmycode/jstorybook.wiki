@@ -66,9 +66,13 @@
 * viewtool.messenger.pane.relationに、___RelationListGetMessage、___RelationShowMessage、___RelationRenewMessageメッセージを追加。RelationListGetMessageを継承
 * view.pane.editor.relationに、___GroupRelationTabクラスを追加。EntityRelationTabを継承
 
-### view.pane.editor.EntityEditorクラス
+### view.pane.editor.EntityEditorPaneクラス
 * フィールドの「エンティティ関連付けのタブ」コメントの下に、一行追加
 * 「関連付けのタブを追加」コメントの下に、メソッドを２つ追加（add、renew）
 * applyMessengerメソッド内に、ShowとRenewのメッセージ２つ分の処理を追加
+* applyMessengerメソッド内の、「関連するエンティティのリストを渡す」コメントの下に、処理を追加
 * renewRelationTabメソッド内に、条件分岐１組を追加
+
+### model.story.EntityEditorModelクラス
+* relationListRenewメソッドに、条件分岐を１組追加
 * 完了
