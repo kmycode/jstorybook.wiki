@@ -14,7 +14,7 @@
 
 ### ビュー用
 * view.pane.listに新しいクラスを追加。EntityListPaneを継承（エンティティがISortableEntityを実装するなら、setViewModelListメソッドにsetOrderButton()を追加すること）
-* viewtool.messenger.paneに新しいメッセンジャを追加。EntityEditorShowMessageを継承
+* viewtool.messenger.paneに新しいメッセージを追加。EntityEditorShowMessageを継承
 
 ### model.story.StoryModelクラス
 * フィールドの、「エンティティをあらわすインスタンス」コメントの下に、一行追加
@@ -63,4 +63,12 @@
 * はいおしまい！
 
 ## 関連付けの画面の種類を追加
-* 
+* viewtool.messenger.pane.relationに、___RelationListGetMessage、___RelationShowMessage、___RelationRenewMessageメッセージを追加。RelationListGetMessageを継承
+* view.pane.editor.relationに、___GroupRelationTabクラスを追加。EntityRelationTabを継承
+
+### view.pane.editor.EntityEditorクラス
+* フィールドの「エンティティ関連付けのタブ」コメントの下に、一行追加
+* 「関連付けのタブを追加」コメントの下に、メソッドを２つ追加（add、renew）
+* applyMessengerメソッド内に、ShowとRenewのメッセージ２つ分の処理を追加
+* renewRelationTabメソッド内に、条件分岐１組を追加
+* 完了
