@@ -36,3 +36,26 @@
 * add___ListPaneメソッドを追加
 * applyMessengerメソッドに処理を追加
 * お疲れ様でした。これで完了です。あとはタブを表示するメニューを作るなりアイコンを作るなり（ｒｙ
+
+## 関連付けの組み合わせを追加
+関連付けの名前は、２つのエンティティの名前をてきとーに組み合わせる（より抽象的なほうを先に置くとgood）<br>
+組み合わせを作る前に、それぞれの種類の関連付けの画面を追加する必要がある
+### SQLite
+* 関連付けの名前を冠したテーブルを作成。カラム名は、id、entity1、entity2、note固定
+* idtableに一行追加
+
+### ドメインモデルとアクセスモデル
+* model.entityにRelationクラスを追加。EntityRelationを継承
+* model.daoに新しいDAOを追加。EntityRelationDAOクラスを継承
+* common.constract.EntityRelation列挙体に新しい列挙子を追加
+* model.entity.columnfactoryの該当クラス２つのcreateColumnListに、`columnList.addRelation`メソッドの呼出を追加
+
+### model.story.StoryModelクラス
+* フィールドの、「エンティティをあらわすインスタンス」コメントの下に、一行追加
+* setDAOメソッド内の、「初期化・データの読み込み」コメントの下に、一行追加
+* setDAOメソッド内の、「関連付け」コメントの下に、一行追加
+* saveメソッドに、一行追加
+* 「エンティティ同士の関係」コメントの下に、メソッドを４つ追加
+* はいおしまい！
+
+## 関連付けの画面の種類を追加
