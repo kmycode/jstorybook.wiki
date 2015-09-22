@@ -18,6 +18,9 @@
 * [設定項目](SettingSpec)
 * [文字列リテラル](StringLiteralSpec)
 
+###チップ
+* [エンティティの追加](AddEntityWay)
+
 ###現在分かっている問題点
 * [GETバグ](GetBug)
 
