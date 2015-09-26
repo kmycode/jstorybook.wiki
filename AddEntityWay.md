@@ -18,10 +18,10 @@
 
 ### model.story.StoryModelクラス
 * フィールドの、「エンティティをあらわすインスタンス」コメントの下に、一行追加
-* setDAOメソッド内の、「初期化・データの読み込み」コメントの下に、一行追加
-* saveメソッドに、一行追加
+* getDAOListメソッドに、一行追加
+* 「DAO」コメントの下に、メソッドを１つ追加
 * 「エンティティをあらわすモデルクラス」コメントの下に、メソッドを１つ追加
-* new,edit,delete（,up,down）メソッドを追加
+* new,edit,delete,association（,up,down）メソッドを追加
 
 ### model.story.StoryEntityColumnModelクラス
 * フィールドを１つ追加
@@ -36,6 +36,7 @@
 * add___ListPaneメソッドを追加
 * applyMessengerメソッドに処理を追加
 * お疲れ様でした。これで完了です。あとはタブを表示するメニューを作るなりアイコンを作るなり（ｒｙ
+* 関連図は、model.entity.pane.AssociationModel、view.pane.AssociationChartPaneを修正
 
 ## 関連付けの組み合わせを追加
 関連付けの名前は、２つのエンティティの名前をてきとーに組み合わせる（より抽象的なほうを先に置くとgood）<br>
