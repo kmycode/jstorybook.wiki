@@ -9,17 +9,19 @@ Javaランタイムさえあれば、どのプラットフォームでも動か�
 jStorybookの動作には、Java 8以降が必要です。[Java最新版をダウンロード・インストールする](https://java.com/ja/download/)<br>
 Javaがインストール出来ない環境の場合は、[お察し下さい](http://ja.uncyclopedia.info/wiki/%E3%81%8A%E5%AF%9F%E3%81%97%E4%B8%8B%E3%81%95%E3%81%84)
 
-##jStorybook本体をインストール
+##jStorybookをインストール
 ###バイナリをインストール（推奨）
-インストールは簡単だが、更新が遅い
+####Ver.6
+* ベクターからダウンロード（準備中）
+
+####Ver.5
 * [こちらのリンク](https://github.com/kmycode/jstorybook/blob/master/jStorybook_5.0.0.zip)にとぶ
 * 画面中央にある、灰色のスペースの中にあるView Rawをクリックする
 * ファイルのダウンロードが始まる
 * ダウンロードしたzipを解凍し、中にある jstorybook.jar をダブルクリックすると起動
 
 ###ソースコードからインストール
-開発中の最新のjStorybookが使えるが、バグがたくさんあるかもしれないので注意
-* コードをgitで落とす
+* コードをgitで落とす（Ver.6はdevelop、Ver.5はmasterのブランチ）
 * NetBeansを起動し、コードをコンパイル
 * NetBeans以外の開発環境をお使いの方は、頑張ってください
 
