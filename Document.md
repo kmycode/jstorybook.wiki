@@ -2,7 +2,7 @@
 
 ##序章
 * 動作環境と注意点
-* [jStorybookとは](About)
+* [jStorybookとは](About_New) /（[旧](About)）
 * [用語説明](Words)
 * [インストール](Install)
 
