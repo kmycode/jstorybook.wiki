@@ -1,7 +1,7 @@
 #説明書
 
 ##序章
-* 動作環境と注意点
+* [動作環境と注意点](Emvironment)
 * [jStorybookとは](About_New) /（[旧](About)）
 * [用語説明](Words)
 * [インストール](Install)
