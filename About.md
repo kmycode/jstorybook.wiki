@@ -1,4 +1,4 @@
-#jStorybookとは
+#jStorybookとは（ver.5向け）
 jStorybookとは、ざっくり言えば、ストーリーを構成する手助けをするソフトです。
 
 ##具体的に何をするの？
