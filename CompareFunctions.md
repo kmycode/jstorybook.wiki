@@ -2,8 +2,8 @@
 
 |項目|説明|
 |---|---|
-|jS|jStorybook Ver.6.x以降|
-|oS|jStorybook Ver.5.x以前（便宜上oStorybookを略して表記）|
+|jS|jStorybook Ver.6.0.0 alpha|
+|oS|jStorybook Ver.5.0.0（便宜上oStorybookを略して表記）|
 |A|国内で一番メジャーと思われる競合ソフト ver.4.1.0 rc|
 
 |項目|説明|
