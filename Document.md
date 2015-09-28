@@ -13,7 +13,7 @@
 
 ##画面の見方
 * [メニュー](Menu)
-* タブのドッキング
+* [タブのドッキング](DockingTab)
 
 ##パネル
 * [関連図](AssociationChart)
