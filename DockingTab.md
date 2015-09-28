@@ -40,4 +40,4 @@ jStorybookでは、タブの位置をある程度変えることが出来ます�
 
 ここでマウスを離すと、タブがそこへ移動されました。
 
-![](https://github.com/kmycode/jstorybook/blob/develop/image/docking_move.png)
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/image/docking_move.png)
