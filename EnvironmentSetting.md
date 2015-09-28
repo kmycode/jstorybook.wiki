@@ -25,4 +25,6 @@
 Macで、システムのメニューバーを使用します。<br>
 このチェックをONにすると、メニューの位置が画像のように移動されます。他のアプリと同じ感覚で、jStorybookをお使いいただけます。（Macのみ）
 
+※この設定を有効にすると、フォントやフォントサイズの設定を変更しても、メニューにその設定が適用されません。
+
 ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/image/mac_menu.png)
