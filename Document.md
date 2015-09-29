@@ -23,8 +23,8 @@
 * [関連図](AssociationChart)
 
 ##チャート
-* チャートについて
-* チャート一覧
+* [チャートについて](Chart)
+* [チャート一覧](ChartList)
 
 ##機能
 * [環境設定](EnvironmentSetting)
