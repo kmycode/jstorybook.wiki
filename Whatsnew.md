@@ -1,5 +1,11 @@
 #更新履歴
 
+##Ver 6.0.0 alpha1 (2015.9.27) Commit 72
+* SwingからJavaFXへ移行するため、一から全部作り直し
+* 複数の編集画面が同時に操作できるように
+* 一部のエンティティ、関連図を実装
+![Ver 6.0.0 alpha1](https://github.com/kmycode/jstorybook/blob/develop/image/windows.png)
+
 ##Ver 5.0.0（2015.8.27）
 * ソフトのほぼ全てを日本語化、一部チャートの文字化け改善
 * 名前が「苗字＋名前」の順で表示されるなど、日本人向けの修正
