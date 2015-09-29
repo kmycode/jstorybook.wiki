@@ -15,6 +15,10 @@
 * [メニュー](Menu)
 * [タブのドッキング](DockingTab)
 
+##ストーリー
+* [ストーリー新規作成](NewStory)
+* [ストーリー設定](StorySetting)
+
 ##パネル
 * [関連図](AssociationChart)
 
@@ -24,7 +28,6 @@
 
 ##機能
 * [環境設定](EnvironmentSetting)
-* ストーリー設定
 
 ##困ったときは
 * [Q&A](QAA)
