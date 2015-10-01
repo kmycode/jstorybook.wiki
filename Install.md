@@ -10,7 +10,8 @@
 ##jStorybookをインストール
 ###バイナリをインストール（推奨）
 ####Ver.6
-* ベクターからダウンロード（準備中）
+* [ベクター](http://www.vector.co.jp/soft/other/java/se511276.html)からダウンロード
+* ダウンロードしたzipを解凍し、中にある jstorybook.exe （Mac、Linuxはjstorybook.jar） をダブルクリックすると起動
 
 ####Ver.5
 * [こちらのリンク](https://github.com/kmycode/jstorybook/blob/master/jStorybook_5.0.0.zip)にとぶ
