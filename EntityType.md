@@ -8,6 +8,12 @@
 
 言わずと知れた、ストーリーに出てくる人そのものです。
 
+## 性【6.0.0 alpha2】
+
+登場人物の性別を、男女以外にも登録することが出来ます。<br>
+ここで登録した性別は、登場人物の編集画面で選択できます。<br>
+１人の登場人物には、１つの性しか適用できません。
+
 ## 集団
 
 ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/group_large.png)
@@ -23,6 +29,13 @@
 エミリーの家、山田君の家、学校の教室、音楽室、などといった場所を登録することが出来ます。<br>
 ここで登録した場所は、シーンを作成するときに利用します。<br>
 アイコンは、野原にさされた旗をイメージしました。
+
+## キーワード【6.0.0 alpha2】
+
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/keyword_large.png)
+
+ストーリーに出てくるアイテム、呪文などの固有名詞を登録することが出来ます。<br>
+アイコンは、英文で単語を囲む時のダブルクォートをイメージしました。
 
 ## シーン
 
@@ -41,3 +54,10 @@
 すなわち、「第１話」「第２話」などを登録します。<br>
 １つの章に複数のシーンを登録することが出来ます。<br>
 アイコンは、目次をイメージしました。
+
+## タグ【6.0.0 alpha2】
+
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/tag_large.png)
+
+タグもエンティティの一種です。詳しくは、タグの説明ページを参照して下さい。<br>
+アイコンは、空港などで荷物に付けられるタグを結ぶひもをイメージしました。
