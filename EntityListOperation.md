@@ -23,7 +23,8 @@
 ### ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/edit.png)編集
 
 選択したエンティティを編集します。<br>
-複数のエンティティを選択すると、まとめて編集画面を表示することができます。
+複数のエンティティを選択すると、まとめて編集画面を表示することができます。<br>
+なお、エンティティリストをダブルクリックすることでも編集できます。
 
 ### ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/cancel.png)削除
 
