@@ -15,9 +15,10 @@
 ##エンティティ
 * [エンティティについて](EntityType)
 * [エンティティリストの操作](EntityListOperation)
-* エンティティの編集
+* [エンティティの編集](EntityEditorOperation)
 * エンティティの関連付け
 * タグ機能
+* 属性について
 
 ##画面の見方
 * [メニュー](Menu)
