@@ -8,11 +8,17 @@
 
 言わずと知れた、ストーリーに出てくる人そのものです。
 
-## 性【6.0.0 alpha2】
+## 性
 
 登場人物の性別を、男女以外にも登録することが出来ます。<br>
 ここで登録した性別は、登場人物の編集画面で選択できます。<br>
 １人の登場人物には、１つの性しか適用できません。
+
+## 属性
+
+登場人物のパラメータを設定する画面があり、その項目を自由に定義することができます。<br>
+属性は、集団と関連付けることで、間接的に登場人物と関連付けます。<br>
+詳しくは属性についてを参照して下さい。
 
 ## 集団
 
@@ -30,7 +36,7 @@
 ここで登録した場所は、シーンを作成するときに利用します。<br>
 アイコンは、野原にさされた旗をイメージしました。
 
-## キーワード【6.0.0 alpha2】
+## キーワード
 
 ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/keyword_large.png)
 
@@ -55,7 +61,7 @@
 １つの章に複数のシーンを登録することが出来ます。<br>
 アイコンは、目次をイメージしました。
 
-## タグ【6.0.0 alpha2】
+## タグ
 
 ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/tag_large.png)
 
