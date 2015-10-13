@@ -1,6 +1,6 @@
 # 今後の展望
 
-![](https://raw.githubusercontent.com/kmycode/jstorybook/347ce785f631d8dedce1ee4604cc6f7ab0e27f2c/image/future.png)
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/image/future.png)
 
 ## 当面の目標は、前身であるoStorybookに追いつくこと
 本ソフトは、一から作ったものではありますが、oStorybookを前身としています。バージョンが6から始まるのも、そのためです。<br>
