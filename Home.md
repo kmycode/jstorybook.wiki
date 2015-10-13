@@ -9,8 +9,11 @@
 ##目次
 * [更新履歴](Whatsnew)
 * [説明書](Document)
-* [開発者向け](Developers)
+
+##目次（その他）
+* 今後の展望
 * [機能比較表](CompareFunctions)
+* [開発者向け](Developers)
 
 ##関連リンク
 * [oStorybookのSourceForgeプロジェクトページ](http://sourceforge.net/p/ostorybook/)
