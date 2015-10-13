@@ -16,7 +16,7 @@
 * [エンティティについて](EntityType)
 * [エンティティリストの操作](EntityListOperation)
 * [エンティティの編集](EntityEditorOperation)
-* エンティティの関連付け
+* [エンティティの関連付け](EntityRelation)
 * タグ機能
 * 属性について
 
