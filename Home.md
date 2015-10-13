@@ -11,7 +11,7 @@
 * [説明書](Document)
 
 ##目次（その他）
-* 今後の展望
+* [今後の展望](Future)
 * [機能比較表](CompareFunctions)
 * [開発者向け](Developers)
 
