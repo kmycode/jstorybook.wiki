@@ -17,7 +17,7 @@
 * [エンティティの関連付け](EntityRelation)
 * [タグ機能](EntityTag)
 * [属性について](PersonAttribute)
-* 性別について
+* [性別について](PersonSex)
 
 ##画面の見方
 * [メニュー](Menu)
