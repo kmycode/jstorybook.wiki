@@ -18,7 +18,7 @@
 * [エンティティの編集](EntityEditorOperation)
 * [エンティティの関連付け](EntityRelation)
 * [タグ機能](EntityTag)
-* 属性について
+* [属性について](PersonAttribute)
 
 ##画面の見方
 * [メニュー](Menu)
