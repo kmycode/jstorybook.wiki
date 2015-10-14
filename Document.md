@@ -1,7 +1,5 @@
 #説明書
 
-【6.0.0 alpha2】とあるものは、現在開発中のバージョンで新たに実装された機能です。
-
 ##序章
 * [動作環境と注意点](Emvironment)
 * [jStorybookとは](About_New) /（[旧](About)）
@@ -19,6 +17,7 @@
 * [エンティティの関連付け](EntityRelation)
 * [タグ機能](EntityTag)
 * [属性について](PersonAttribute)
+* 性別について
 
 ##画面の見方
 * [メニュー](Menu)
