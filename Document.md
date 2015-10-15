@@ -30,7 +30,7 @@
 ##ペイン
 * [関連図](AssociationChart)
 * [エンティティ検索](EntitySearch)
-* シーン一括編集
+* [シーン一括編集](SceneNovel)
 
 ##チャート
 * [チャートについて](Chart)
