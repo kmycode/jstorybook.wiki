@@ -30,6 +30,12 @@
 そのエンティティを中心とした、新しい関連図が開きます。<br>
 関連図は、エンティティの種類だけ用意されています。この他にも、シーン・場所などの関連図を見ることも出来ます。
 
-さらに、以下のように関連図の中心にあるエンティティをクリックすると、そのエンティティの編集画面を表示することが出来ます。
+## エンティティの編集画面へジャンプ
+
+以下のように関連図の中心にあるエンティティをクリックすると、そのエンティティの編集画面を表示することが出来ます。
 
 ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/image/association_mouseover_edit.png)
+
+また、周りのエンティティは、右クリックすることで編集画面を表示できます。
+
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/image/association_contextmenu.png)
