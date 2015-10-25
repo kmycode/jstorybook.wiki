@@ -38,6 +38,13 @@ jStorybookでは、ストーリーを構成する要素をエンティティと�
 ここで登録した場所は、シーンを作成するときに利用します。<br>
 アイコンは、野原にさされた旗をイメージしました。
 
+## イベント
+
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/event_large.png)
+
+文化祭、修学旅行、天下一武闘会といった催しから、おばあさんの家に泊まる期間などといった、開始時刻と終了時刻を持つ要素を管理することができます。<br>
+アイコンは、運動会の入場門・退場門をイメージしました。
+
 ## キーワード
 
 ![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/keyword_large.png)
@@ -62,6 +69,17 @@ jStorybookでは、ストーリーを構成する要素をエンティティと�
 すなわち、「第１話」「第２話」などを登録します。<br>
 １つの章に複数のシーンを登録することが出来ます。<br>
 アイコンは、目次をイメージしました。
+
+## 編
+
+章は、話を区切る単位です。編は、本編、外伝のような、より抽象的な単位を示します。
+
+## 話の線
+
+![](https://raw.githubusercontent.com/kmycode/jstorybook/develop/src/jstorybook/resource/icon/storyline_large.png)
+
+話の線（Storyline／Ver.5以前は「構想線」／Ver.4以前は「ストーリー・部分」）を管理します。<br>
+「主人公たちは敵の倒し方を話し合った。一方、敵のアジトでは‥」のような、異なる空間での話の流れを区別することができます。
 
 ## タグ
 
