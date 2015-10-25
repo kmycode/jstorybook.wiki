@@ -10,7 +10,8 @@
 ##jStorybookをインストール
 ###バイナリをインストール（推奨）
 ####Ver.6
-* [ベクター](http://www.vector.co.jp/soft/other/java/se511276.html)からダウンロード
+* [ベクター](http://www.vector.co.jp/soft/other/java/se511276.html)からダウンロード（最新版のみ）
+* [GitHub](https://github.com/kmycode/jstorybook/releases)からダウンロード（落とすバージョンを選択できる）
 * ダウンロードしたzipを解凍し、中にある jstorybook.exe （Mac、Linuxはjstorybook.jar） をダブルクリックすると起動
 
 ####Ver.5
@@ -21,6 +22,7 @@
 
 ###ソースコードからインストール
 * 安定版ではなく、現在開発中の一番新しいやつなので注意。大きなバグ残ってる可能性あり
+* データファイルの内部構造に変更があった場合、古いファイルを新しいファイルに変換するプログラムはリリース直前（つまり最後）に作るので、古いファイルを最新のプログラムで使いたいなら自分でエラーメッセージ解析してSQLite3へ直接書き込む必要あり
 * コードをgitで落とす
 
 |バージョン|ブランチ名|
